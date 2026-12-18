@@ -1,6 +1,6 @@
 # Zidane Benlamlih
 
-**Ingénieur full stack Java** · Montpellier, France · [LinkedIn](https://www.linkedin.com/in/zidane-ben-lamlih-11a381235)
+**Ingénieur full stack Java** · France · [LinkedIn](https://www.linkedin.com/in/zidane-ben-lamlih-11a381235)
 
 Je développe des API REST et je modernise des applications Java. Diplômé du master en ingénierie logicielle de l’ISTIC à Rennes, je recherche un poste en développement Java ou full stack.
 
